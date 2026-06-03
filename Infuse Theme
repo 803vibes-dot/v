@@ -1,0 +1,99 @@
+{
+"filters": [
+{
+"id": "q-best",
+"groupId": "quality",
+"name": "BEST",
+"pattern": "(?i)^(?=.*♛)",
+"imageURL": "",
+"tagColor": "#26FFFFFF",
+"borderColor": "#00000000",
+"textColor": "#FFFFFFFF",
+"tagStyle": "filled",
+"isEnabled": true,
+"type": "filter"
+},
+{
+"id": "q-good",
+"groupId": "quality",
+"name": "GOOD",
+"pattern": "(?i)^(?=.*[⭑✦])",
+"imageURL": "",
+"tagColor": "#1AFFFFFF",
+"borderColor": "#00000000",
+"textColor": "#F0F0F0",
+"tagStyle": "filled",
+"isEnabled": true,
+"type": "filter"
+},
+{
+"id": "r-4k",
+"groupId": "resolution",
+"name": "4K",
+"pattern": "(?i)\b(?:2160p|4k|uhd)\b",
+"imageURL": "",
+"tagColor": "#22FFFFFF",
+"borderColor": "#00000000",
+"textColor": "#FFFFFFFF",
+"tagStyle": "filled",
+"isEnabled": true,
+"type": "filter"
+},
+{
+"id": "v-dv",
+"groupId": "visual",
+"name": "Dolby Vision",
+"pattern": "(?i)\b(?:dv|dovi|dolby[\s._-]?vision)\b",
+"imageURL": "",
+"tagColor": "#14FFFFFF",
+"borderColor": "#00000000",
+"textColor": "#FFFFFFFF",
+"tagStyle": "filled",
+"isEnabled": true,
+"type": "filter"
+},
+{
+"id": "a-atmos",
+"groupId": "audio",
+"name": "Atmos",
+"pattern": "(?i)\batmos\b",
+"imageURL": "",
+"tagColor": "#14FFFFFF",
+"borderColor": "#00000000",
+"textColor": "#FFFFFFFF",
+"tagStyle": "filled",
+"isEnabled": true,
+"type": "filter"
+}
+],
+"groups": [
+{
+"id": "quality",
+"name": "Quality",
+"color": "#FFFFFF",
+"borderColor": "#00000000",
+"isExpanded": true
+},
+{
+"id": "resolution",
+"name": "Resolution",
+"color": "#FFFFFF",
+"borderColor": "#00000000",
+"isExpanded": true
+},
+{
+"id": "visual",
+"name": "Visual",
+"color": "#FFFFFF",
+"borderColor": "#00000000",
+"isExpanded": true
+},
+{
+"id": "audio",
+"name": "Audio",
+"color": "#FFFFFF",
+"borderColor": "#00000000",
+"isExpanded": true
+}
+]
+}
